@@ -1,16 +1,16 @@
-## Hi there 👋
+[![1PaSHa4 · Разработка и автоматизация. Веб-интерфейсы, данные, интеграции и инженерные эксперименты](media/profile-cover.webp)](https://github.com/1PaSHa4/portfolio)
 
-<!--
-**1PaSHa4/1PaSHa4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Делаю сайты и инструменты, которые помогают найти нужные данные, убрать ручные шаги и связать уже работающие системы. Берусь и за нестандартные задачи, где сначала нужно собрать прототип и понять, что реально работает.
 
-Here are some ideas to get you started:
+**[Открыть портфолио](https://github.com/1PaSHa4/portfolio)** · [Все проекты](https://github.com/1PaSHa4/portfolio/blob/main/PROJECTS.md) · [Обсудить задачу](https://github.com/1PaSHa4/portfolio/issues/new)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Избранные проекты
+
+| Проект | Что получилось |
+| --- | --- |
+| **[Видзанін](https://github.com/1PaSHa4/portfolio/blob/main/cases/vidzanin.md)** | Поиск по **188 110 файлам** цифрового архива, мобильный каталог и автопревью PDF. |
+| **[Wiki Manager](https://github.com/1PaSHa4/portfolio/blob/main/cases/wiki-manager.md)** | Шесть инструментов MCP для работы с MediaWiki, включая предпросмотр изменений. |
+| **[Rubik Optimization](https://github.com/1PaSHa4/portfolio/blob/main/cases/rubik.md)** | Компактный решатель на TypeScript. **10 из 10** кубиков в финале make.fun. |
+| **[CASCADE](https://github.com/1PaSHa4/portfolio/blob/main/cases/cascade.md)** | Lua-контроллер и телеметрия в Minecraft. **28** задокументированных игровых полётов. |
+
+**Веб и данные** — JavaScript, Python, SQLite/FTS5. **Интеграции** — API, MCP, PowerShell. **Прототипы и оптимизация** — TypeScript, Lua/Luau, тестирование и бенчмарки.
